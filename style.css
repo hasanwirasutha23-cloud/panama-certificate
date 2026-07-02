@@ -1,0 +1,54 @@
+body{
+
+    margin:0;
+    background:white;
+    font-family:Arial;
+
+}
+
+.container{
+
+    width:300px;
+    margin:auto;
+
+}
+
+.logo{
+
+    width:250px;
+    margin-top:10px;
+
+}
+
+.photo{
+
+    width:150px;
+    display:block;
+    margin-top:10px;
+    margin-bottom:20px;
+
+}
+
+h1{
+
+    color:#333;
+
+}
+
+h2{
+
+    font-size:18px;
+    margin-bottom:3px;
+    color:#333;
+
+}
+
+.blue{
+
+    background:#3f80bc;
+    color:white;
+    padding:3px;
+    margin-bottom:10px;
+    font-size:18px;
+
+}
